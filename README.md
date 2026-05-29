@@ -1,40 +1,20 @@
-\# To-Do List Project
 
-
+# To-Do List Project
 
 A simple To-Do List application built using Python.
 
+## Features
 
+* Add tasks
+* View tasks
+* Remove tasks
 
-\## Features
+## Technologies Used
 
+* Python
+* Git
+* GitHub
 
-
-\* Add tasks
-
-\* View tasks
-
-\* Remove tasks
-
-
-
-\## Technologies Used
-
-
-
-\* Python
-
-\* Git
-
-\* GitHub
-
-
-
-\## Author
-
-
+## Author
 
 Vaishnavi Lakshmi
-
-
-
